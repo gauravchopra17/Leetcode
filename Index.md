@@ -5,3 +5,6 @@ All solved problems organized by pattern/category.
 
 ## Uncategorized
 - [Two Sum](./LeetCode/Easy/Two%20Sum) - *Easy*
+
+## Pre sum map
+- [Subarray Sum Equals K](./LeetCode/Medium/Subarray%20Sum%20Equals%20K) - *Medium*
