@@ -10,5 +10,6 @@ All solved problems organized by pattern/category.
 - [Subarray Sum Equals K](./LeetCode/Medium/Subarray%20Sum%20Equals%20K) - *Medium*
 
 ## Arrays & Hashing
+- [Third Maximum Number](./LeetCode/Easy/Third%20Maximum%20Number) - *Easy*
 - [Pascal's Triangle II](./LeetCode/Easy/Pascals%20Triangle%20II) - *Easy*
 - [Pascal's Triangle](./LeetCode/Easy/Pascals%20Triangle) - *Easy*
