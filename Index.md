@@ -15,3 +15,6 @@ All solved problems organized by pattern/category.
 - [Third Maximum Number](./LeetCode/Easy/Third%20Maximum%20Number) - *Easy*
 - [Pascal's Triangle II](./LeetCode/Easy/Pascals%20Triangle%20II) - *Easy*
 - [Pascal's Triangle](./LeetCode/Easy/Pascals%20Triangle) - *Easy*
+
+## Two Pointers
+- [3Sum](./LeetCode/Medium/3Sum) - *Medium*
