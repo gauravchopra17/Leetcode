@@ -7,7 +7,7 @@
 | **Language** | cpp |
 | **Solved On** | December 31, 2026 |
 | **Link** | [View Problem](https://leetcode.com/problems/4sum/) |
-| **Runtime** | 22 ms |
+| **Runtime** | 19 ms |
 | **Memory** | 17.2 MB |
 
 ## Problem Description
